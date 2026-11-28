@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [November 2026](#november-2026) | 10 | 15 |
+| [November 2026](#november-2026) | 10 | 16 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
 | [August 2026](#august-2026) | 7 | 7 |
@@ -93,12 +93,13 @@ The first number counts builds with a change in the files we follow. The second 
 | [6842](builds/6842.md) | Nov 02, 2026 21:40 | Game data changed; see the report for exact values. | [Card](infographics/6842.svg) |
 
 <details>
-<summary>Show 15 other builds from November 2026</summary>
+<summary>Show 16 other builds from November 2026</summary>
 
 No value changed in the six files we follow. Other game files may have changed.
 
 | Build | Recorded (UTC) | Card |
 |---:|---|---|
+| [6883](builds/6883.md) | Nov 28, 2026 17:10 | [Card](infographics/6883.svg) |
 | [6873](builds/6873.md) | Nov 27, 2026 05:29 | [Card](infographics/6873.svg) |
 | [6872](builds/6872.md) | Nov 27, 2026 05:07 | [Card](infographics/6872.svg) |
 | [6865](builds/6865.md) | Nov 23, 2026 19:41 | [Card](infographics/6865.svg) |

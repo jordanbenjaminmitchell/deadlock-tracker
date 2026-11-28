@@ -9,21 +9,37 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6882](reports/builds/6882.md) on Nov 28, 2026 at 02:35 UTC.
+**Latest build recorded:** [6883](reports/builds/6883.md) on Nov 28, 2026 at 17:10 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Nov 28, 2026 across 421 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Nov 28, 2026 across 422 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-Baba — Bullet armor damage reduction changed from **-7.0** to **-4.0**.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Baba — Bullet armor damage reduction changed from -7.0 to -4.0. Build 6882."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6883."></a>
 
-[See everything found in build 6882](reports/builds/6882.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/09f9017193cc65084ef86aff45b7b3458fb2db0c).
+[See everything found in build 6883](reports/builds/6883.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2a1c8eab9ccf60b13a602cce3b1299b4880cc586).
 
 ### Previous updates
+
+#### Build 6882 · Nov 28, 2026 02:35 UTC
+
+Baba — Bullet armor damage reduction changed from **-7.0** to **-4.0**.
+
+<a href="reports/infographics/6882.svg"><img src="reports/infographics/6882.svg" width="280" alt="Baba — Bullet armor damage reduction changed from -7.0 to -4.0. Build 6882."></a>
+
+Key values in this update:
+
+- **Baba — Bullet armor damage reduction**: -7.0 → **-4.0** (Up 3)
+- **Baba · Threadsap — Ability cooldown**: 28.0 → **26.0** (Down 2 · 7.14%)
+- **Baba bench melee — Charge time**: 0.55 → **0.45** (Down 0.1 · 18.18%)
+- **Baba · Granny Long Legs — Ability cooldown**: 32 → **30**
+- **Baba · Threadsap — Magic damage per bullet**: 12 → **18**
+
+[See all changes in build 6882](reports/builds/6882.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/09f9017193cc65084ef86aff45b7b3458fb2db0c).
 
 #### Build 6880 · Nov 27, 2026 17:03 UTC
 
