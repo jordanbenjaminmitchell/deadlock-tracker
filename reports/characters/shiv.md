@@ -4,6 +4,12 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6889 · Nov 30, 2026
+
+- **Shiv — Maximum health**: 760.0 → **785.0** (Up 25 · 3.29%)
+
+[Full update](../builds/6889.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153)
+
 ## Build 6871 · Nov 26, 2026
 
 - **Shiv — Maximum health**: 830.0 → **760.0** (Down 70 · 8.43%)

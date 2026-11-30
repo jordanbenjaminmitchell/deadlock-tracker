@@ -4,6 +4,13 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6889 · Nov 30, 2026
+
+- **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
+- **Baba · Granny Long Legs — Melee spirit damage**: 0 → **26**
+
+[Full update](../builds/6889.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153)
+
 ## Build 6882 · Nov 28, 2026
 
 - **Baba — Bullet armor damage reduction**: -7.0 → **-4.0** (Up 3)

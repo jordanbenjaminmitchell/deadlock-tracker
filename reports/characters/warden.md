@@ -4,6 +4,16 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6889 · Nov 30, 2026
+
+- **Warden — Maximum health**: 740.0 → **765.0** (Up 25 · 3.38%)
+- **Warden — Stamina regen per second**: 0.222222 → **0.190476** (Down 0.031746 · 14.29%)
+- **Warden · Last Stand — Pulse dps**: 70 → **65** (Down 5 · 7.14%)
+- **Warden · Last Stand — Health steal pct hero**: 90 → **70**
+- **Warden · Last Stand — Radius**: 12m → **11m**
+
+[Full update](../builds/6889.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153)
+
 ## Build 6871 · Nov 26, 2026
 
 - **Warden — Maximum health**: 805.0 → **740.0** (Down 65 · 8.07%)

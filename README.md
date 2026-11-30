@@ -9,19 +9,19 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6883](reports/builds/6883.md) on Nov 28, 2026 at 17:10 UTC.
+**Latest build recorded:** [6889](reports/builds/6889.md) on Nov 30, 2026 at 02:06 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Nov 28, 2026 across 422 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Nov 30, 2026 across 423 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-No value changed in the game data this tracker watches.
+Violet — Maximum health changed from **650.0** to **675.0**.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6883."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Violet — Maximum health changed from 650.0 to 675.0. Build 6889."></a>
 
-[See everything found in build 6883](reports/builds/6883.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2a1c8eab9ccf60b13a602cce3b1299b4880cc586).
+[See everything found in build 6889](reports/builds/6889.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153).
 
 ### Previous updates
 
@@ -65,32 +65,16 @@ This build changed data without a simple value to highlight.
 
 [See all changes in build 6875](reports/builds/6875.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/6d9ccf2531f8b097e7b97908765eda6f1b501de1).
 
-#### Build 6871 · Nov 26, 2026 17:24 UTC
-
-Violet — Maximum health changed from **710.0** to **650.0**.
-
-<a href="reports/infographics/6871.svg"><img src="reports/infographics/6871.svg" width="280" alt="Violet — Maximum health changed from 710.0 to 650.0. Build 6871."></a>
-
-Key values in this update:
-
-- **Violet — Maximum health**: 710.0 → **650.0** (Down 60 · 8.45%)
-- **Holliday — Maximum health**: 780.0 → **715.0** (Down 65 · 8.33%)
-- **Abrams — Maximum health**: 800.0 → **735.0** (Down 65 · 8.12%)
-- **Baba — Maximum health**: 780.0 → **715.0** (Down 65 · 8.33%)
-- **Base — Maximum health**: 780.0 → **715.0** (Down 65 · 8.33%)
-
-[See all changes in build 6871](reports/builds/6871.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/77b862290ad3050cafd2e9c3f47e0532e9d6dcfd).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
-- **Baba — Bullet armor damage reduction**: -7.0 → **-4.0** (Up 3) · Nov 28, 2026 02:35 UTC · Build 6882 ([card](reports/infographics/recent/6882-6476cb13c445.svg); [full update](reports/builds/6882.md))
-- **Baba · Threadsap — Ability cooldown**: 28.0 → **26.0** (Down 2 · 7.14%) · Nov 28, 2026 02:35 UTC · Build 6882 ([card](reports/infographics/recent/6882-656826c19670.svg); [full update](reports/builds/6882.md))
-- **Baba bench melee — Charge time**: 0.55 → **0.45** (Down 0.1 · 18.18%) · Nov 28, 2026 02:35 UTC · Build 6882 ([card](reports/infographics/recent/6882-26d127780a24.svg); [full update](reports/builds/6882.md))
-- **Baba · Granny Long Legs — Ability cooldown**: 32 → **30** · Nov 28, 2026 02:35 UTC · Build 6882 ([card](reports/infographics/recent/6882-80494ea0a579.svg); [full update](reports/builds/6882.md))
-- **Baba · Threadsap — Magic damage per bullet**: 12 → **18** · Nov 28, 2026 02:35 UTC · Build 6882 ([card](reports/infographics/recent/6882-f1bab7468888.svg); [full update](reports/builds/6882.md))
+- **Violet — Maximum health**: 650.0 → **675.0** (Up 25 · 3.85%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-f0e54a274367.svg); [full update](reports/builds/6889.md))
+- **Holliday — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-3ddbd2b0cc87.svg); [full update](reports/builds/6889.md))
+- **Abrams — Maximum health**: 735.0 → **760.0** (Up 25 · 3.40%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-777af53dabbd.svg); [full update](reports/builds/6889.md))
+- **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-1235c438c0a6.svg); [full update](reports/builds/6889.md))
+- **Base — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-7c738095dec8.svg); [full update](reports/builds/6889.md))
 
 </details>
 <!-- RECENT_CHANGES_END -->

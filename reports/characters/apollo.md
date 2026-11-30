@@ -4,6 +4,13 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6889 · Nov 30, 2026
+
+- **Apollo — Maximum health**: 705.0 → **730.0** (Up 25 · 3.55%)
+- **Apollo · Riposte — Pommel knock back speed**: 250.0 → **150.0** (Down 100 · 40.00%)
+
+[Full update](../builds/6889.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153)
+
 ## Build 6882 · Nov 28, 2026
 
 - **Apollo · Riposte — Ability cooldown**: 22 → **20**

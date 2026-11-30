@@ -4,6 +4,12 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6889 · Nov 30, 2026
+
+- **Rem — Maximum health**: 625.0 → **650.0** (Up 25 · 4.00%)
+
+[Full update](../builds/6889.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153)
+
 ## Build 6871 · Nov 26, 2026
 
 - **Rem — Maximum health**: 680.0 → **625.0** (Down 55 · 8.09%)

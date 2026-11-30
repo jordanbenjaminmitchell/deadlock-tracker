@@ -6,51 +6,51 @@ Find an update by character or mode, or browse the builds below. Dates show when
 
 ## Find changes by character or mode
 
-- **Abrams:** [21 builds](characters/abrams.md)
-- **Apollo:** [24 builds](characters/apollo.md)
-- **Baba:** [8 builds](characters/baba.md)
-- **Bebop:** [26 builds](characters/bebop.md)
-- **Billy:** [24 builds](characters/billy.md)
-- **Calico:** [20 builds](characters/calico.md)
-- **Celeste:** [29 builds](characters/celeste.md)
-- **Deadman Danny:** [6 builds](characters/deadman-danny.md)
-- **Drifter:** [22 builds](characters/drifter.md)
-- **Dynamo:** [25 builds](characters/dynamo.md)
-- **Graves:** [28 builds](characters/graves.md)
-- **Grey Talon:** [25 builds](characters/grey-talon.md)
-- **Haze:** [23 builds](characters/haze.md)
-- **Holliday:** [21 builds](characters/holliday.md)
-- **Infernus:** [24 builds](characters/infernus.md)
-- **Ivy:** [27 builds](characters/ivy.md)
-- **Kelvin:** [24 builds](characters/kelvin.md)
-- **Lady Geist:** [24 builds](characters/lady-geist.md)
-- **Lash:** [21 builds](characters/lash.md)
-- **McGinnis:** [29 builds](characters/mcginnis.md)
-- **Mina:** [21 builds](characters/mina.md)
-- **Mirage:** [27 builds](characters/mirage.md)
-- **Mo &amp; Krill:** [24 builds](characters/mo-krill.md)
-- **Nurse Harrow:** [5 builds](characters/nurse-harrow.md)
-- **Paige:** [26 builds](characters/paige.md)
-- **Paradox:** [24 builds](characters/paradox.md)
-- **Pocket:** [26 builds](characters/pocket.md)
-- **Rat King:** [7 builds](characters/rat-king.md)
-- **Rem:** [22 builds](characters/rem.md)
-- **Seven:** [20 builds](characters/seven.md)
-- **Shiv:** [29 builds](characters/shiv.md)
-- **Silver:** [25 builds](characters/silver.md)
-- **Sinclair:** [23 builds](characters/sinclair.md)
-- **Solomon:** [5 builds](characters/solomon.md)
+- **Abrams:** [22 builds](characters/abrams.md)
+- **Apollo:** [25 builds](characters/apollo.md)
+- **Baba:** [9 builds](characters/baba.md)
+- **Bebop:** [27 builds](characters/bebop.md)
+- **Billy:** [25 builds](characters/billy.md)
+- **Calico:** [21 builds](characters/calico.md)
+- **Celeste:** [30 builds](characters/celeste.md)
+- **Deadman Danny:** [7 builds](characters/deadman-danny.md)
+- **Drifter:** [23 builds](characters/drifter.md)
+- **Dynamo:** [26 builds](characters/dynamo.md)
+- **Graves:** [29 builds](characters/graves.md)
+- **Grey Talon:** [26 builds](characters/grey-talon.md)
+- **Haze:** [24 builds](characters/haze.md)
+- **Holliday:** [22 builds](characters/holliday.md)
+- **Infernus:** [25 builds](characters/infernus.md)
+- **Ivy:** [28 builds](characters/ivy.md)
+- **Kelvin:** [25 builds](characters/kelvin.md)
+- **Lady Geist:** [25 builds](characters/lady-geist.md)
+- **Lash:** [22 builds](characters/lash.md)
+- **McGinnis:** [30 builds](characters/mcginnis.md)
+- **Mina:** [22 builds](characters/mina.md)
+- **Mirage:** [28 builds](characters/mirage.md)
+- **Mo &amp; Krill:** [25 builds](characters/mo-krill.md)
+- **Nurse Harrow:** [6 builds](characters/nurse-harrow.md)
+- **Paige:** [27 builds](characters/paige.md)
+- **Paradox:** [25 builds](characters/paradox.md)
+- **Pocket:** [27 builds](characters/pocket.md)
+- **Rat King:** [8 builds](characters/rat-king.md)
+- **Rem:** [23 builds](characters/rem.md)
+- **Seven:** [21 builds](characters/seven.md)
+- **Shiv:** [30 builds](characters/shiv.md)
+- **Silver:** [26 builds](characters/silver.md)
+- **Sinclair:** [24 builds](characters/sinclair.md)
+- **Solomon:** [6 builds](characters/solomon.md)
 - **Street Brawl:** [browse mode changes](street-brawl.md) · 27 builds
-- **The Doorman:** [27 builds](characters/the-doorman.md)
-- **Venator:** [27 builds](characters/venator.md)
-- **Victor:** [27 builds](characters/victor.md)
-- **Vindicta:** [19 builds](characters/vindicta.md)
-- **Violet:** [6 builds](characters/violet.md)
-- **Viscous:** [23 builds](characters/viscous.md)
-- **Vyper:** [25 builds](characters/vyper.md)
-- **Warden:** [25 builds](characters/warden.md)
-- **Wraith:** [27 builds](characters/wraith.md)
-- **Yamato:** [25 builds](characters/yamato.md)
+- **The Doorman:** [28 builds](characters/the-doorman.md)
+- **Venator:** [28 builds](characters/venator.md)
+- **Victor:** [28 builds](characters/victor.md)
+- **Vindicta:** [20 builds](characters/vindicta.md)
+- **Violet:** [7 builds](characters/violet.md)
+- **Viscous:** [24 builds](characters/viscous.md)
+- **Vyper:** [26 builds](characters/vyper.md)
+- **Warden:** [26 builds](characters/warden.md)
+- **Wraith:** [28 builds](characters/wraith.md)
+- **Yamato:** [26 builds](characters/yamato.md)
 
 ### Items
 
@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [November 2026](#november-2026) | 10 | 16 |
+| [November 2026](#november-2026) | 11 | 16 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
 | [August 2026](#august-2026) | 7 | 7 |
@@ -81,6 +81,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6889](builds/6889.md) | Nov 30, 2026 02:06 | Violet — Maximum health changed from 650.0 to 675.0. | [Card](infographics/6889.svg) |
 | [6882](builds/6882.md) | Nov 28, 2026 02:35 | Baba — Bullet armor damage reduction changed from -7.0 to -4.0. | [Card](infographics/6882.svg) |
 | [6880](builds/6880.md) | Nov 27, 2026 17:03 | Game data changed; see the report for exact values. | [Card](infographics/6880.svg) |
 | [6877](builds/6877.md) | Nov 27, 2026 15:02 | Game data changed; see the report for exact values. | [Card](infographics/6877.svg) |
