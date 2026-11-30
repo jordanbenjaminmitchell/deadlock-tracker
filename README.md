@@ -9,21 +9,47 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6889](reports/builds/6889.md) on Nov 30, 2026 at 02:06 UTC.
+**Latest build recorded:** [6891](reports/builds/6891.md) on Nov 30, 2026 at 22:48 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Nov 30, 2026 across 423 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Nov 30, 2026 across 425 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-Violet — Maximum health changed from **650.0** to **675.0**.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Violet — Maximum health changed from 650.0 to 675.0. Build 6889."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6891."></a>
 
-[See everything found in build 6889](reports/builds/6889.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153).
+[See everything found in build 6891](reports/builds/6891.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/fa8be5c2272c70971b3838fe00b0bb5d9e99407e).
 
 ### Previous updates
+
+#### Build 6890 · Nov 30, 2026 15:25 UTC
+
+Rejuv params — Rejuvinator drop duration changed from **7.5** to **6.5**.
+
+<a href="reports/infographics/6890.svg"><img src="reports/infographics/6890.svg" width="280" alt="Rejuv params — Rejuvinator drop duration changed from 7.5 to 6.5. Build 6890."></a>
+
+- **Rejuv params — Rejuvinator drop duration**: 7.5 → **6.5** (Down 1 · 13.33%)
+
+[See all changes in build 6890](reports/builds/6890.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/cc5743b6987030a2afec4f7f1bddefe5b4510732).
+
+#### Build 6889 · Nov 30, 2026 02:06 UTC
+
+Violet — Maximum health changed from **650.0** to **675.0**.
+
+<a href="reports/infographics/6889.svg"><img src="reports/infographics/6889.svg" width="280" alt="Violet — Maximum health changed from 650.0 to 675.0. Build 6889."></a>
+
+Key values in this update:
+
+- **Violet — Maximum health**: 650.0 → **675.0** (Up 25 · 3.85%)
+- **Holliday — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
+- **Abrams — Maximum health**: 735.0 → **760.0** (Up 25 · 3.40%)
+- **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
+- **Base — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
+
+[See all changes in build 6889](reports/builds/6889.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153).
 
 #### Build 6882 · Nov 28, 2026 02:35 UTC
 
@@ -57,24 +83,16 @@ This build changed data without a simple value to highlight.
 
 [See all changes in build 6877](reports/builds/6877.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/d2920730705cecb154a751dc6959787b98992580).
 
-#### Build 6875 · Nov 27, 2026 06:41 UTC
-
-This build changed data without a simple value to highlight.
-
-<a href="reports/infographics/6875.svg"><img src="reports/infographics/6875.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6875."></a>
-
-[See all changes in build 6875](reports/builds/6875.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/6d9ccf2531f8b097e7b97908765eda6f1b501de1).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
+- **Rejuv params — Rejuvinator drop duration**: 7.5 → **6.5** (Down 1 · 13.33%) · Nov 30, 2026 15:25 UTC · Build 6890 ([card](reports/infographics/recent/6890-066adcb6dfa8.svg); [full update](reports/builds/6890.md))
 - **Violet — Maximum health**: 650.0 → **675.0** (Up 25 · 3.85%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-f0e54a274367.svg); [full update](reports/builds/6889.md))
 - **Holliday — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-3ddbd2b0cc87.svg); [full update](reports/builds/6889.md))
 - **Abrams — Maximum health**: 735.0 → **760.0** (Up 25 · 3.40%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-777af53dabbd.svg); [full update](reports/builds/6889.md))
 - **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-1235c438c0a6.svg); [full update](reports/builds/6889.md))
-- **Base — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](reports/infographics/recent/6889-7c738095dec8.svg); [full update](reports/builds/6889.md))
 
 </details>
 <!-- RECENT_CHANGES_END -->

@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [November 2026](#november-2026) | 11 | 16 |
+| [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
 | [August 2026](#august-2026) | 7 | 7 |
@@ -81,6 +81,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6890](builds/6890.md) | Nov 30, 2026 15:25 | Rejuv params — Rejuvinator drop duration changed from 7.5 to 6.5. | [Card](infographics/6890.svg) |
 | [6889](builds/6889.md) | Nov 30, 2026 02:06 | Violet — Maximum health changed from 650.0 to 675.0. | [Card](infographics/6889.svg) |
 | [6882](builds/6882.md) | Nov 28, 2026 02:35 | Baba — Bullet armor damage reduction changed from -7.0 to -4.0. | [Card](infographics/6882.svg) |
 | [6880](builds/6880.md) | Nov 27, 2026 17:03 | Game data changed; see the report for exact values. | [Card](infographics/6880.svg) |
@@ -94,12 +95,13 @@ The first number counts builds with a change in the files we follow. The second 
 | [6842](builds/6842.md) | Nov 02, 2026 21:40 | Game data changed; see the report for exact values. | [Card](infographics/6842.svg) |
 
 <details>
-<summary>Show 16 other builds from November 2026</summary>
+<summary>Show 17 other builds from November 2026</summary>
 
 No value changed in the six files we follow. Other game files may have changed.
 
 | Build | Recorded (UTC) | Card |
 |---:|---|---|
+| [6891](builds/6891.md) | Nov 30, 2026 22:48 | [Card](infographics/6891.svg) |
 | [6883](builds/6883.md) | Nov 28, 2026 17:10 | [Card](infographics/6883.svg) |
 | [6873](builds/6873.md) | Nov 27, 2026 05:29 | [Card](infographics/6873.svg) |
 | [6872](builds/6872.md) | Nov 27, 2026 05:07 | [Card](infographics/6872.svg) |
