@@ -1,18 +1,18 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6891](builds/6891.md) on Nov 30, 2026 at 22:48 UTC.
+**Latest build recorded:** [6894](builds/6894.md) on Dec 01, 2026 at 21:52 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Nov 30, 2026 across 425 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 01, 2026 across 426 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
-No value changed in the game data this tracker watches.
+Infernus · Flame Dash — Ability cooldown between charge changed from **0** to **14**.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6891."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. Build 6894."></a>
 
-[See everything found in build 6891](builds/6891.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/fa8be5c2272c70971b3838fe00b0bb5d9e99407e).
+[See everything found in build 6894](builds/6894.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb).
 
 ### Previous updates
 
@@ -66,23 +66,15 @@ This build changed data without a simple value to highlight.
 
 [See all changes in build 6880](builds/6880.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/38f122b60950338aacba5d62fabfd83a7d5bc3fb).
 
-#### Build 6877 · Nov 27, 2026 15:02 UTC
-
-This build changed data without a simple value to highlight.
-
-<a href="infographics/6877.svg"><img src="infographics/6877.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6877."></a>
-
-[See all changes in build 6877](builds/6877.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/d2920730705cecb154a751dc6959787b98992580).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
-- **Rejuv params — Rejuvinator drop duration**: 7.5 → **6.5** (Down 1 · 13.33%) · Nov 30, 2026 15:25 UTC · Build 6890 ([card](infographics/recent/6890-066adcb6dfa8.svg); [full update](builds/6890.md))
-- **Violet — Maximum health**: 650.0 → **675.0** (Up 25 · 3.85%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](infographics/recent/6889-f0e54a274367.svg); [full update](builds/6889.md))
-- **Holliday — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](infographics/recent/6889-3ddbd2b0cc87.svg); [full update](builds/6889.md))
-- **Abrams — Maximum health**: 735.0 → **760.0** (Up 25 · 3.40%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](infographics/recent/6889-777af53dabbd.svg); [full update](builds/6889.md))
-- **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%) · Nov 30, 2026 02:06 UTC · Build 6889 ([card](infographics/recent/6889-1235c438c0a6.svg); [full update](builds/6889.md))
+- **Infernus · Flame Dash — Ability cooldown between charge**: 0 → **14** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](infographics/recent/6894-7416a26991f6.svg); [full update](builds/6894.md))
+- **Venator · Consecrating Grenade — Ability cooldown between charge**: 0 → **3** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](infographics/recent/6894-a3b78c17f28d.svg); [full update](builds/6894.md))
+- **Haze · Smoke Bomb — Ability cooldown between charge**: 0 → **7** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](infographics/recent/6894-360c2f09a46b.svg); [full update](builds/6894.md))
+- **Paradox · Time Wall — Ability cooldown between charge**: 0 → **2** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](infographics/recent/6894-f0bcbd26e913.svg); [full update](builds/6894.md))
+- **Yamato · Flying Slash — Ability cooldown between charge**: 0 → **5** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](infographics/recent/6894-25006ebe4601.svg); [full update](builds/6894.md))
 
 </details>

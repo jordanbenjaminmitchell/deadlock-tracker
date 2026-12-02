@@ -4,6 +4,12 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6894 · Dec 01, 2026
+
+- **Infernus · Flame Dash — Ability cooldown between charge**: 0 → **14**
+
+[Full update](../builds/6894.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb)
+
 ## Build 6889 · Nov 30, 2026
 
 - **Infernus — Maximum health**: 760.0 → **785.0** (Up 25 · 3.29%)

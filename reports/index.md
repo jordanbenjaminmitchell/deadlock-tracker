@@ -18,12 +18,12 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Dynamo:** [26 builds](characters/dynamo.md)
 - **Graves:** [29 builds](characters/graves.md)
 - **Grey Talon:** [26 builds](characters/grey-talon.md)
-- **Haze:** [24 builds](characters/haze.md)
+- **Haze:** [25 builds](characters/haze.md)
 - **Holliday:** [22 builds](characters/holliday.md)
-- **Infernus:** [25 builds](characters/infernus.md)
+- **Infernus:** [26 builds](characters/infernus.md)
 - **Ivy:** [28 builds](characters/ivy.md)
 - **Kelvin:** [25 builds](characters/kelvin.md)
-- **Lady Geist:** [25 builds](characters/lady-geist.md)
+- **Lady Geist:** [26 builds](characters/lady-geist.md)
 - **Lash:** [22 builds](characters/lash.md)
 - **McGinnis:** [30 builds](characters/mcginnis.md)
 - **Mina:** [22 builds](characters/mina.md)
@@ -31,7 +31,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Mo &amp; Krill:** [25 builds](characters/mo-krill.md)
 - **Nurse Harrow:** [6 builds](characters/nurse-harrow.md)
 - **Paige:** [27 builds](characters/paige.md)
-- **Paradox:** [25 builds](characters/paradox.md)
+- **Paradox:** [26 builds](characters/paradox.md)
 - **Pocket:** [27 builds](characters/pocket.md)
 - **Rat King:** [8 builds](characters/rat-king.md)
 - **Rem:** [23 builds](characters/rem.md)
@@ -42,7 +42,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Solomon:** [6 builds](characters/solomon.md)
 - **Street Brawl:** [browse mode changes](street-brawl.md) · 27 builds
 - **The Doorman:** [28 builds](characters/the-doorman.md)
-- **Venator:** [28 builds](characters/venator.md)
+- **Venator:** [29 builds](characters/venator.md)
 - **Victor:** [28 builds](characters/victor.md)
 - **Vindicta:** [20 builds](characters/vindicta.md)
 - **Violet:** [7 builds](characters/violet.md)
@@ -50,7 +50,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Vyper:** [26 builds](characters/vyper.md)
 - **Warden:** [26 builds](characters/warden.md)
 - **Wraith:** [28 builds](characters/wraith.md)
-- **Yamato:** [26 builds](characters/yamato.md)
+- **Yamato:** [27 builds](characters/yamato.md)
 
 ### Items
 
@@ -62,6 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
+| [December 2026](#december-2026) | 1 | 0 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -76,6 +77,12 @@ The first number counts builds with a change in the files we follow. The second 
 | [December 2025](#december-2025) | 11 | 23 |
 | [November 2025](#november-2025) | 8 | 22 |
 | [October 2025](#october-2025) | 1 | 7 |
+
+## December 2026
+
+| Build | Recorded (UTC) | What stood out | Card |
+|---:|---|---|---|
+| [6894](builds/6894.md) | Dec 01, 2026 21:52 | Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. | [Card](infographics/6894.svg) |
 
 ## November 2026
 
