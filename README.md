@@ -9,21 +9,37 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6894](reports/builds/6894.md) on Dec 01, 2026 at 21:52 UTC.
+**Latest build recorded:** [6895](reports/builds/6895.md) on Dec 02, 2026 at 17:17 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 01, 2026 across 426 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 02, 2026 across 427 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-Infernus · Flame Dash — Ability cooldown between charge changed from **0** to **14**.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. Build 6894."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6895."></a>
 
-[See everything found in build 6894](reports/builds/6894.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb).
+[See everything found in build 6895](reports/builds/6895.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/23282b5ce8d57fc8455c529f34a33486dce18b3c).
 
 ### Previous updates
+
+#### Build 6894 · Dec 01, 2026 21:52 UTC
+
+Infernus · Flame Dash — Ability cooldown between charge changed from **0** to **14**.
+
+<a href="reports/infographics/6894.svg"><img src="reports/infographics/6894.svg" width="280" alt="Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. Build 6894."></a>
+
+Key values in this update:
+
+- **Infernus · Flame Dash — Ability cooldown between charge**: 0 → **14**
+- **Venator · Consecrating Grenade — Ability cooldown between charge**: 0 → **3**
+- **Haze · Smoke Bomb — Ability cooldown between charge**: 0 → **7**
+- **Paradox · Time Wall — Ability cooldown between charge**: 0 → **2**
+- **Yamato · Flying Slash — Ability cooldown between charge**: 0 → **5**
+
+[See all changes in build 6894](reports/builds/6894.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb).
 
 #### Build 6890 · Nov 30, 2026 15:25 UTC
 

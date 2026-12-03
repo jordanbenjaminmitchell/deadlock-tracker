@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 1 | 0 |
+| [December 2026](#december-2026) | 1 | 1 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -83,6 +83,18 @@ The first number counts builds with a change in the files we follow. The second 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
 | [6894](builds/6894.md) | Dec 01, 2026 21:52 | Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. | [Card](infographics/6894.svg) |
+
+<details>
+<summary>Show 1 other builds from December 2026</summary>
+
+No value changed in the six files we follow. Other game files may have changed.
+
+| Build | Recorded (UTC) | Card |
+|---:|---|---|
+| [6895](builds/6895.md) | Dec 02, 2026 17:17 | [Card](infographics/6895.svg) |
+
+</details>
+
 
 ## November 2026
 
