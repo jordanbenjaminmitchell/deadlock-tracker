@@ -1,18 +1,18 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6895](builds/6895.md) on Dec 02, 2026 at 17:17 UTC.
+**Latest build recorded:** [6897](builds/6897.md) on Dec 04, 2026 at 21:40 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 02, 2026 across 427 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 04, 2026 across 428 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
 No value changed in the game data this tracker watches.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6895."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6897."></a>
 
-[See everything found in build 6895](builds/6895.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/23282b5ce8d57fc8455c529f34a33486dce18b3c).
+[See everything found in build 6897](builds/6897.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/39b80b69e0c36139faef4cceb71abf2f9303db44).
 
 ### Previous updates
 
