@@ -9,19 +9,19 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6897](reports/builds/6897.md) on Dec 04, 2026 at 21:40 UTC.
+**Latest build recorded:** [6899](reports/builds/6899.md) on Dec 07, 2026 at 00:20 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 04, 2026 across 428 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 07, 2026 across 429 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
 No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6897."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6899."></a>
 
-[See everything found in build 6897](reports/builds/6897.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/39b80b69e0c36139faef4cceb71abf2f9303db44).
+[See everything found in build 6899](reports/builds/6899.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/741383d8ab9953c63d42ebff59b51ea180805e1f).
 
 ### Previous updates
 
