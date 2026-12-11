@@ -9,21 +9,37 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6899](reports/builds/6899.md) on Dec 07, 2026 at 00:20 UTC.
+**Latest build recorded:** [6909](reports/builds/6909.md) on Dec 11, 2026 at 01:03 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 07, 2026 across 429 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 11, 2026 across 431 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-No value changed in the game data this tracker watches.
+This build changed game data, but there is no simple before-and-after value to highlight.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6899."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6909."></a>
 
-[See everything found in build 6899](reports/builds/6899.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/741383d8ab9953c63d42ebff59b51ea180805e1f).
+[See everything found in build 6909](reports/builds/6909.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ddfb25af194da8cad0328db996d842e45e3d9688).
 
 ### Previous updates
+
+#### Build 6905 · Dec 10, 2026 20:25 UTC
+
+Corrupted penalty defs\[2\] — Roll weight changed from **1.0** to **0.65**.
+
+<a href="reports/infographics/6905.svg"><img src="reports/infographics/6905.svg" width="280" alt="Corrupted penalty defs\[2\] — Roll weight changed from 1.0 to 0.65. Build 6905."></a>
+
+Key values in this update:
+
+- **Corrupted penalty defs\[2\] — Roll weight**: 1.0 → **0.65** (Down 0.35 · 35.00%)
+- **Citadel basketball — Force mult bullet**: 12.0 → **2.0** (Down 10 · 83.33%)
+- **Citadel basketball — Minimum player ball touch force**: 80.0 → **40.0** (Down 40 · 50.00%)
+- **Citadel basketball — Minimum player light melee force**: 600.0 → **800.0** (Up 200 · 33.33%)
+- **Citadel basketball — Player light melee chip angle**: 60.0 → **65.0** (Up 5 · 8.33%)
+
+[See all changes in build 6905](reports/builds/6905.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/37c2518b18fb51058f81f08dbe153e1a8cfa2e63).
 
 #### Build 6894 · Dec 01, 2026 21:52 UTC
 
@@ -67,40 +83,16 @@ Key values in this update:
 
 [See all changes in build 6889](reports/builds/6889.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153).
 
-#### Build 6882 · Nov 28, 2026 02:35 UTC
-
-Baba — Bullet armor damage reduction changed from **-7.0** to **-4.0**.
-
-<a href="reports/infographics/6882.svg"><img src="reports/infographics/6882.svg" width="280" alt="Baba — Bullet armor damage reduction changed from -7.0 to -4.0. Build 6882."></a>
-
-Key values in this update:
-
-- **Baba — Bullet armor damage reduction**: -7.0 → **-4.0** (Up 3)
-- **Baba · Threadsap — Ability cooldown**: 28.0 → **26.0** (Down 2 · 7.14%)
-- **Baba bench melee — Charge time**: 0.55 → **0.45** (Down 0.1 · 18.18%)
-- **Baba · Granny Long Legs — Ability cooldown**: 32 → **30**
-- **Baba · Threadsap — Magic damage per bullet**: 12 → **18**
-
-[See all changes in build 6882](reports/builds/6882.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/09f9017193cc65084ef86aff45b7b3458fb2db0c).
-
-#### Build 6880 · Nov 27, 2026 17:03 UTC
-
-This build changed data without a simple value to highlight.
-
-<a href="reports/infographics/6880.svg"><img src="reports/infographics/6880.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6880."></a>
-
-[See all changes in build 6880](reports/builds/6880.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/38f122b60950338aacba5d62fabfd83a7d5bc3fb).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
-- **Infernus · Flame Dash — Ability cooldown between charge**: 0 → **14** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](reports/infographics/recent/6894-7416a26991f6.svg); [full update](reports/builds/6894.md))
-- **Venator · Consecrating Grenade — Ability cooldown between charge**: 0 → **3** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](reports/infographics/recent/6894-a3b78c17f28d.svg); [full update](reports/builds/6894.md))
-- **Haze · Smoke Bomb — Ability cooldown between charge**: 0 → **7** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](reports/infographics/recent/6894-360c2f09a46b.svg); [full update](reports/builds/6894.md))
-- **Paradox · Time Wall — Ability cooldown between charge**: 0 → **2** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](reports/infographics/recent/6894-f0bcbd26e913.svg); [full update](reports/builds/6894.md))
-- **Yamato · Flying Slash — Ability cooldown between charge**: 0 → **5** · Dec 01, 2026 21:52 UTC · Build 6894 ([card](reports/infographics/recent/6894-25006ebe4601.svg); [full update](reports/builds/6894.md))
+- **Corrupted penalty defs\[2\] — Roll weight**: 1.0 → **0.65** (Down 0.35 · 35.00%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](reports/infographics/recent/6905-c271135f70f8.svg); [full update](reports/builds/6905.md))
+- **Citadel basketball — Force mult bullet**: 12.0 → **2.0** (Down 10 · 83.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](reports/infographics/recent/6905-2c9eee7979b3.svg); [full update](reports/builds/6905.md))
+- **Citadel basketball — Minimum player ball touch force**: 80.0 → **40.0** (Down 40 · 50.00%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](reports/infographics/recent/6905-531331100b49.svg); [full update](reports/builds/6905.md))
+- **Citadel basketball — Minimum player light melee force**: 600.0 → **800.0** (Up 200 · 33.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](reports/infographics/recent/6905-a80082496afc.svg); [full update](reports/builds/6905.md))
+- **Citadel basketball — Player light melee chip angle**: 60.0 → **65.0** (Up 5 · 8.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](reports/infographics/recent/6905-101164daa3ec.svg); [full update](reports/builds/6905.md))
 
 </details>
 <!-- RECENT_CHANGES_END -->

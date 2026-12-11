@@ -9,7 +9,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Abrams:** [22 builds](characters/abrams.md)
 - **Apollo:** [25 builds](characters/apollo.md)
 - **Baba:** [9 builds](characters/baba.md)
-- **Bebop:** [27 builds](characters/bebop.md)
+- **Bebop:** [28 builds](characters/bebop.md)
 - **Billy:** [25 builds](characters/billy.md)
 - **Calico:** [21 builds](characters/calico.md)
 - **Celeste:** [30 builds](characters/celeste.md)
@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 1 | 3 |
+| [December 2026](#december-2026) | 3 | 3 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,8 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6909](builds/6909.md) | Dec 11, 2026 01:03 | Game data changed; see the report for exact values. | [Card](infographics/6909.svg) |
+| [6905](builds/6905.md) | Dec 10, 2026 20:25 | Corrupted penalty defs\[2\] — Roll weight changed from 1.0 to 0.65. | [Card](infographics/6905.svg) |
 | [6894](builds/6894.md) | Dec 01, 2026 21:52 | Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. | [Card](infographics/6894.svg) |
 
 <details>

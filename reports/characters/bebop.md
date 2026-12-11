@@ -4,6 +4,12 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6905 · Dec 10, 2026
+
+- **Bebop — Slippery accel resistance**: new setting **0.5**
+
+[Full update](../builds/6905.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/37c2518b18fb51058f81f08dbe153e1a8cfa2e63)
+
 ## Build 6889 · Nov 30, 2026
 
 - **Bebop — Maximum health**: 805.0 → **830.0** (Up 25 · 3.11%)
