@@ -9,21 +9,29 @@ These are changes in extracted files. A value changing in a file does not, on it
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6909](reports/builds/6909.md) on Dec 11, 2026 at 01:03 UTC.
+**Latest build recorded:** [6913](reports/builds/6913.md) on Dec 12, 2026 at 04:30 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 11, 2026 across 431 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 12, 2026 across 434 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-This build changed game data, but there is no simple before-and-after value to highlight.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6909."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6913."></a>
 
-[See everything found in build 6909](reports/builds/6909.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ddfb25af194da8cad0328db996d842e45e3d9688).
+[See everything found in build 6913](reports/builds/6913.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/f01138fa6ce761352d3e3cc76661d6b9731602ad).
 
 ### Previous updates
+
+#### Build 6909 · Dec 11, 2026 01:03 UTC
+
+This build changed data without a simple value to highlight.
+
+<a href="reports/infographics/6909.svg"><img src="reports/infographics/6909.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6909."></a>
+
+[See all changes in build 6909](reports/builds/6909.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ddfb25af194da8cad0328db996d842e45e3d9688).
 
 #### Build 6905 · Dec 10, 2026 20:25 UTC
 
