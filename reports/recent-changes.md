@@ -1,18 +1,18 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6913](builds/6913.md) on Dec 12, 2026 at 04:30 UTC.
+**Latest build recorded:** [6915](builds/6915.md) on Dec 20, 2026 at 04:50 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 12, 2026 across 434 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 20, 2026 across 435 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
-No value changed in the game data this tracker watches.
+Rat King · Rule, Ratannia\! — Street brawl value changed from **9** to **7**.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6913."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. Build 6915."></a>
 
-[See everything found in build 6913](builds/6913.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/f01138fa6ce761352d3e3cc76661d6b9731602ad).
+[See everything found in build 6915](builds/6915.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/1936827edbd39ed83ec99a35ffa138f7f6eda966).
 
 ### Previous updates
 
@@ -66,31 +66,15 @@ Rejuv params — Rejuvinator drop duration changed from **7.5** to **6.5**.
 
 [See all changes in build 6890](builds/6890.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/cc5743b6987030a2afec4f7f1bddefe5b4510732).
 
-#### Build 6889 · Nov 30, 2026 02:06 UTC
-
-Violet — Maximum health changed from **650.0** to **675.0**.
-
-<a href="infographics/6889.svg"><img src="infographics/6889.svg" width="280" alt="Violet — Maximum health changed from 650.0 to 675.0. Build 6889."></a>
-
-Key values in this update:
-
-- **Violet — Maximum health**: 650.0 → **675.0** (Up 25 · 3.85%)
-- **Holliday — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
-- **Abrams — Maximum health**: 735.0 → **760.0** (Up 25 · 3.40%)
-- **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
-- **Base — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
-
-[See all changes in build 6889](builds/6889.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/580cde9aec07ccddd1ae63366ba5e836b0e1d153).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
+- **Rat King · Rule, Ratannia\! — Street brawl value**: 9 → **7** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-5d554202960a.svg); [full update](builds/6915.md))
+- **Celestial Blessing — Ability cooldown**: 30 → **40** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-05b9706490fb.svg); [full update](builds/6915.md))
+- **Seraphim Wings — Air bonus damage taken**: -40 → **0** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-0f644b92e27d.svg); [full update](builds/6915.md))
 - **Corrupted penalty defs\[2\] — Roll weight**: 1.0 → **0.65** (Down 0.35 · 35.00%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-c271135f70f8.svg); [full update](builds/6905.md))
 - **Citadel basketball — Force mult bullet**: 12.0 → **2.0** (Down 10 · 83.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-2c9eee7979b3.svg); [full update](builds/6905.md))
-- **Citadel basketball — Minimum player ball touch force**: 80.0 → **40.0** (Down 40 · 50.00%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-531331100b49.svg); [full update](builds/6905.md))
-- **Citadel basketball — Minimum player light melee force**: 600.0 → **800.0** (Up 200 · 33.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-a80082496afc.svg); [full update](builds/6905.md))
-- **Citadel basketball — Player light melee chip angle**: 60.0 → **65.0** (Up 5 · 8.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-101164daa3ec.svg); [full update](builds/6905.md))
 
 </details>

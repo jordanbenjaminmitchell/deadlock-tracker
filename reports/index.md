@@ -40,7 +40,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Silver:** [26 builds](characters/silver.md)
 - **Sinclair:** [24 builds](characters/sinclair.md)
 - **Solomon:** [6 builds](characters/solomon.md)
-- **Street Brawl:** [browse mode changes](street-brawl.md) · 27 builds
+- **Street Brawl:** [browse mode changes](street-brawl.md) · 28 builds
 - **The Doorman:** [28 builds](characters/the-doorman.md)
 - **Venator:** [29 builds](characters/venator.md)
 - **Victor:** [28 builds](characters/victor.md)
@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 3 | 6 |
+| [December 2026](#december-2026) | 4 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6915](builds/6915.md) | Dec 20, 2026 04:50 | Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. | [Card](infographics/6915.svg) |
 | [6909](builds/6909.md) | Dec 11, 2026 01:03 | Game data changed; see the report for exact values. | [Card](infographics/6909.svg) |
 | [6905](builds/6905.md) | Dec 10, 2026 20:25 | Corrupted penalty defs\[2\] — Roll weight changed from 1.0 to 0.65. | [Card](infographics/6905.svg) |
 | [6894](builds/6894.md) | Dec 01, 2026 21:52 | Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. | [Card](infographics/6894.svg) |

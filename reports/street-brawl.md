@@ -1,17 +1,37 @@
 # Street Brawl changes
 
-The latest archived build is [6913](builds/6913.md). It has no confirmed Street Brawl value change.
+The latest archived build is [6915](builds/6915.md). It has 17 confirmed Street Brawl changes.
 
-## Most recent confirmed change: build 6871
+## Most recent confirmed change: build 6915
 
-Recorded Nov 26, 2026 at 17:24 UTC. [Read the build report](builds/6871.md) or [check the source commit](https://github.com/SteamTracking/GameTracking-Deadlock/commit/77b862290ad3050cafd2e9c3f47e0532e9d6dcfd).
+Recorded Dec 20, 2026 at 04:50 UTC. [Read the build report](builds/6915.md) or [check the source commit](https://github.com/SteamTracking/GameTracking-Deadlock/commit/1936827edbd39ed83ec99a35ffa138f7f6eda966).
 
-- **Baba · Threadsap — Street brawl value**: 14 → **7**
-- **Warden · Last Stand — Street brawl value**: Game data reference → **Game data reference**
-- **Warden · Last Stand — Street brawl value**: Game data reference → **Game data reference**
-- **Street Brawl — Gold per round\[4\]**: 14000 → **14600** (Up 600 · 4.29%)
+- **Baba · Threadsap — Street brawl value**: setting removed (previously 7)
+- **Paige · Bookwyrm — Street brawl value**: new setting **Game data reference**
+- **Paige · Bookwyrm — Street brawl value**: new setting **3m**
+- **Solomon · Setup Bishop — Street brawl value**: new setting **5**
+- **Solomon · Setup Bishop — Street brawl value**: new setting **1**
+- **The Doorman · Doorway — Street brawl value**: new setting **30**
+- **Graves · Borrowed Decree — Street brawl value**: new setting **200**
+- **Graves · Borrowed Decree — Street brawl value**: new setting **135**
+- **Graves · Borrowed Decree — Street brawl stat scale**: new setting **6.0**
+- **Rat King · Rat Swarm — Street brawl value**: new setting **4**
+- **Rat King · Rule, Ratannia\! — Street brawl value**: new setting **200**
+- **Rat King · Rule, Ratannia\! — Street brawl value**: 9 → **7**
+- **Mina · Nox Nostra — Street brawl value**: new setting **100**
+- **Mina · Rake — Street brawl value**: new setting **50**
+- **McGinnis · Mini Turret — Street brawl value**: new setting **20**
+- **Bebop · Sticky Bomb — Street brawl value**: new setting **Game data reference**
+- **Bebop · Sticky Bomb — Street brawl value**: new setting **Game data reference**
 
 ## Earlier Street Brawl updates
+
+### Build 6871 · Nov 26, 2026
+
+- **Baba · Threadsap — Street brawl value**: 14 → **7**
+- **Street Brawl — Gold per round\[4\]**: 14000 → **14600** (Up 600 · 4.29%)
+
+[Full update](builds/6871.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/77b862290ad3050cafd2e9c3f47e0532e9d6dcfd)
 
 ### Build 6866 · Nov 24, 2026
 

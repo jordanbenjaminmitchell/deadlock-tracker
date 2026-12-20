@@ -117,6 +117,7 @@ Items with a recorded value in both saved builds. Names come from game data and 
 
 ## Celestial Blessing
 
+- **Celestial Blessing — Ability cooldown**: 30 → **40** · Dec 20, 2026 · [build 6915](builds/6915.md)
 - **Celestial Blessing — Ability cooldown**: 50 → **30** · Mar 21, 2026 · [build 6403](builds/6403.md)
 - **Celestial Blessing — Heal percent amount**: 50 → **60** · Mar 21, 2026 · [build 6403](builds/6403.md)
 - **Celestial Blessing — Minimum heal**: 300 → **400** · Mar 21, 2026 · [build 6403](builds/6403.md)
@@ -764,6 +765,7 @@ Items with a recorded value in both saved builds. Names come from game data and 
 
 ## Seraphim Wings
 
+- **Seraphim Wings — Air bonus damage taken**: -40 → **0** · Dec 20, 2026 · [build 6915](builds/6915.md)
 - **Seraphim Wings — Air bonus damage taken**: -60 → **-40** · Apr 30, 2026 · [build 6468](builds/6468.md)
 - **Seraphim Wings — Air bonus damage taken**: -40 → **-60** · Mar 21, 2026 · [build 6403](builds/6403.md)
 
