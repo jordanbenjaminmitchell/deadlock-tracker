@@ -1,20 +1,36 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6915](builds/6915.md) on Dec 20, 2026 at 04:50 UTC.
+**Latest build recorded:** [6916](builds/6916.md) on Dec 20, 2026 at 09:38 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 20, 2026 across 435 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 20, 2026 across 436 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
-Rat King · Rule, Ratannia\! — Street brawl value changed from **9** to **7**.
+This build changed game data, but there is no simple before-and-after value to highlight.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. Build 6915."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6916."></a>
 
-[See everything found in build 6915](builds/6915.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/1936827edbd39ed83ec99a35ffa138f7f6eda966).
+[See everything found in build 6916](builds/6916.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/25ad7bc303b2e3e4c617a6bb63629e1e8961d40a).
 
 ### Previous updates
+
+#### Build 6915 · Dec 20, 2026 04:50 UTC
+
+Rat King · Rule, Ratannia\! — Street brawl value changed from **9** to **7**.
+
+<a href="infographics/6915.svg"><img src="infographics/6915.svg" width="280" alt="Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. Build 6915."></a>
+
+Key values in this update:
+
+- **Rat King · Rule, Ratannia\! — Street brawl value**: 9 → **7**
+- **Celestial Blessing — Ability cooldown**: 30 → **40**
+- **Seraphim Wings — Air bonus damage taken**: -40 → **0**
+- **Paige · Bookwyrm — Street brawl value**: new setting **3m**
+- **Solomon · Setup Bishop — Street brawl value**: new setting **5**
+
+[See all changes in build 6915](builds/6915.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/1936827edbd39ed83ec99a35ffa138f7f6eda966).
 
 #### Build 6909 · Dec 11, 2026 01:03 UTC
 
@@ -55,16 +71,6 @@ Key values in this update:
 - **Yamato · Flying Slash — Ability cooldown between charge**: 0 → **5**
 
 [See all changes in build 6894](builds/6894.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb).
-
-#### Build 6890 · Nov 30, 2026 15:25 UTC
-
-Rejuv params — Rejuvinator drop duration changed from **7.5** to **6.5**.
-
-<a href="infographics/6890.svg"><img src="infographics/6890.svg" width="280" alt="Rejuv params — Rejuvinator drop duration changed from 7.5 to 6.5. Build 6890."></a>
-
-- **Rejuv params — Rejuvinator drop duration**: 7.5 → **6.5** (Down 1 · 13.33%)
-
-[See all changes in build 6890](builds/6890.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/cc5743b6987030a2afec4f7f1bddefe5b4510732).
 
 <details>
 <summary>Last five changes with a verified before and after</summary>

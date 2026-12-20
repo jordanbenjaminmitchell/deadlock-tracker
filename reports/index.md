@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 4 | 6 |
+| [December 2026](#december-2026) | 5 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6916](builds/6916.md) | Dec 20, 2026 09:38 | Game data changed; see the report for exact values. | [Card](infographics/6916.svg) |
 | [6915](builds/6915.md) | Dec 20, 2026 04:50 | Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. | [Card](infographics/6915.svg) |
 | [6909](builds/6909.md) | Dec 11, 2026 01:03 | Game data changed; see the report for exact values. | [Card](infographics/6909.svg) |
 | [6905](builds/6905.md) | Dec 10, 2026 20:25 | Corrupted penalty defs\[2\] — Roll weight changed from 1.0 to 0.65. | [Card](infographics/6905.svg) |
