@@ -1,10 +1,10 @@
 # Deadlock build tracker
 
-See what changed in Deadlock, one update at a time. Each build has a short explanation, a change card, and exact before-and-after values when both are known. [Find a character or mode in the build history](reports/index.md).
+What changed for your hero since the last patch? [Look up a hero or mode](reports/index.md) to see the builds that touched it, or jump straight to [Street Brawl](reports/street-brawl.md).
 
-These are changes in extracted files. A value changing in a file does not, on its own, tell us how it felt or worked in a match.
+Each report compares values in the game files and links back to the source. A changed number tells you what was edited. It can take a match to see how that plays out.
 
-**[Recent updates](reports/recent-changes.md) · [Browse by character or mode](reports/index.md) · [Latest report](reports/latest.md) · [Street Brawl](reports/street-brawl.md)**
+**[Latest report](reports/latest.md) · [Recent changes](reports/recent-changes.md)**
 
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
@@ -95,17 +95,15 @@ These are individual values, so several can come from one build.
 </details>
 <!-- RECENT_CHANGES_END -->
 
-## How to read the changes
+## Reading a build report
 
-The tracker is scheduled to look for a new Deadlock build every five minutes. GitHub may start a scheduled check late. The page changes when [SteamTracking](https://github.com/SteamTracking/GameTracking-Deadlock) records a newer build. [See the latest check](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). A new setting is shown without a guessed old number. Every build report links to its source data.
+The tracker compares selected files from [SteamTracking](https://github.com/SteamTracking/GameTracking-Deadlock). Open **Check the exact source values** in a report to see the underlying data. Some names are development labels, and changes outside the tracked files won’t appear here.
 
-Names come from the game data; some may be development labels. Each report links to the SteamTracking commit it came from. Open **Check the exact source values** in a report if you want the original data behind the plain-language text. The tracker covers selected game data, so a build can still contain changes outside these reports.
+Two examples show how to read the numbers.
 
-The icons on hero and ability cards are [actual Deadlock artwork](assets/icons/SOURCES.md). If matching art is unavailable, the card shows the change without an image.
+- In [Street Brawl build 6794](reports/builds/6794.md), the fifth buy-time value dropped from **65 to 50**. Both builds had a value to compare.
+- In [build 6819](reports/builds/6819.md), a minimum stroke distance of **15.0** appeared for Violet’s Living Ink. [The earlier files](docs/source-investigation-6819.md) give no previous value, so the report leaves it blank.
 
-## Examples from the archive
+Cards use [Deadlock artwork](assets/icons/SOURCES.md) when a matching icon is available.
 
-- [Street Brawl, build 6794](reports/builds/6794.md): the fifth buy-time value changed **65 → 50**, a decrease of 15.
-- [Violet's Living Ink, build 6819](reports/builds/6819.md): **15.0** first appeared as a minimum stroke-distance setting. [The source investigation](docs/source-investigation-6819.md) explains why no earlier number can be verified.
-
-[How the tracker works and how to run it](docs/technical.md)
+[How to run the tracker](docs/technical.md)
