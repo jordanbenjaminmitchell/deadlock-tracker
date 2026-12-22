@@ -8,7 +8,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 
 - **Abrams:** [22 builds](characters/abrams.md)
 - **Apollo:** [25 builds](characters/apollo.md)
-- **Baba:** [9 builds](characters/baba.md)
+- **Baba:** [10 builds](characters/baba.md)
 - **Bebop:** [28 builds](characters/bebop.md)
 - **Billy:** [25 builds](characters/billy.md)
 - **Calico:** [21 builds](characters/calico.md)
@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 5 | 6 |
+| [December 2026](#december-2026) | 7 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,8 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6940](builds/6940.md) | Dec 22, 2026 23:04 | Game data changed; see the report for exact values. | [Card](infographics/6940.svg) |
+| [6938](builds/6938.md) | Dec 22, 2026 21:57 | Corrupted penalty defs\[0\] — Bonus per tier\[1\] changed from -2 to -3. | [Card](infographics/6938.svg) |
 | [6916](builds/6916.md) | Dec 20, 2026 09:38 | Game data changed; see the report for exact values. | [Card](infographics/6916.svg) |
 | [6915](builds/6915.md) | Dec 20, 2026 04:50 | Rat King · Rule, Ratannia\! — Street brawl value changed from 9 to 7. | [Card](infographics/6915.svg) |
 | [6909](builds/6909.md) | Dec 11, 2026 01:03 | Game data changed; see the report for exact values. | [Card](infographics/6909.svg) |

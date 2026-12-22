@@ -1,20 +1,44 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6916](builds/6916.md) on Dec 20, 2026 at 09:38 UTC.
+**Latest build recorded:** [6940](builds/6940.md) on Dec 22, 2026 at 23:04 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 20, 2026 across 436 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 22, 2026 across 438 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
 This build changed game data, but there is no simple before-and-after value to highlight.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6916."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6940."></a>
 
-[See everything found in build 6916](builds/6916.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/25ad7bc303b2e3e4c617a6bb63629e1e8961d40a).
+[See everything found in build 6940](builds/6940.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2005c4adc1d488383973e40c4a07795ad7fb563f).
 
 ### Previous updates
+
+#### Build 6938 · Dec 22, 2026 21:57 UTC
+
+Corrupted penalty defs\[0\] — Bonus per tier\[1\] changed from **-2** to **-3**.
+
+<a href="infographics/6938.svg"><img src="infographics/6938.svg" width="280" alt="Corrupted penalty defs\[0\] — Bonus per tier\[1\] changed from -2 to -3. Build 6938."></a>
+
+Key values in this update:
+
+- **Corrupted penalty defs\[0\] — Bonus per tier\[1\]**: -2 → **-3**
+- **Corrupted penalty defs\[0\] — Bonus per tier\[3\]**: -8 → **-5**
+- **Corrupted penalty defs\[0\] — Bonus per tier\[4\]**: -11 → **-6**
+- **Corrupted penalty defs\[10\] — Bonus per tier\[1\]**: -2 → **-3**
+- **Corrupted penalty defs\[10\] — Bonus per tier\[2\]**: -5 → **-4**
+
+[See all changes in build 6938](builds/6938.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/67e466e84973bf2c19dd629fb84605a5e1a111ee).
+
+#### Build 6916 · Dec 20, 2026 09:38 UTC
+
+This build changed data without a simple value to highlight.
+
+<a href="infographics/6916.svg"><img src="infographics/6916.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6916."></a>
+
+[See all changes in build 6916](builds/6916.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/25ad7bc303b2e3e4c617a6bb63629e1e8961d40a).
 
 #### Build 6915 · Dec 20, 2026 04:50 UTC
 
@@ -40,47 +64,15 @@ This build changed data without a simple value to highlight.
 
 [See all changes in build 6909](builds/6909.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ddfb25af194da8cad0328db996d842e45e3d9688).
 
-#### Build 6905 · Dec 10, 2026 20:25 UTC
-
-Corrupted penalty defs\[2\] — Roll weight changed from **1.0** to **0.65**.
-
-<a href="infographics/6905.svg"><img src="infographics/6905.svg" width="280" alt="Corrupted penalty defs\[2\] — Roll weight changed from 1.0 to 0.65. Build 6905."></a>
-
-Key values in this update:
-
-- **Corrupted penalty defs\[2\] — Roll weight**: 1.0 → **0.65** (Down 0.35 · 35.00%)
-- **Citadel basketball — Force mult bullet**: 12.0 → **2.0** (Down 10 · 83.33%)
-- **Citadel basketball — Minimum player ball touch force**: 80.0 → **40.0** (Down 40 · 50.00%)
-- **Citadel basketball — Minimum player light melee force**: 600.0 → **800.0** (Up 200 · 33.33%)
-- **Citadel basketball — Player light melee chip angle**: 60.0 → **65.0** (Up 5 · 8.33%)
-
-[See all changes in build 6905](builds/6905.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/37c2518b18fb51058f81f08dbe153e1a8cfa2e63).
-
-#### Build 6894 · Dec 01, 2026 21:52 UTC
-
-Infernus · Flame Dash — Ability cooldown between charge changed from **0** to **14**.
-
-<a href="infographics/6894.svg"><img src="infographics/6894.svg" width="280" alt="Infernus · Flame Dash — Ability cooldown between charge changed from 0 to 14. Build 6894."></a>
-
-Key values in this update:
-
-- **Infernus · Flame Dash — Ability cooldown between charge**: 0 → **14**
-- **Venator · Consecrating Grenade — Ability cooldown between charge**: 0 → **3**
-- **Haze · Smoke Bomb — Ability cooldown between charge**: 0 → **7**
-- **Paradox · Time Wall — Ability cooldown between charge**: 0 → **2**
-- **Yamato · Flying Slash — Ability cooldown between charge**: 0 → **5**
-
-[See all changes in build 6894](builds/6894.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/8de0b7c31084164b89ad4b3fbdc533145e224abb).
-
 <details>
 <summary>Last five changes with a verified before and after</summary>
 
 These are individual values, so several can come from one build.
 
-- **Rat King · Rule, Ratannia\! — Street brawl value**: 9 → **7** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-5d554202960a.svg); [full update](builds/6915.md))
-- **Celestial Blessing — Ability cooldown**: 30 → **40** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-05b9706490fb.svg); [full update](builds/6915.md))
-- **Seraphim Wings — Air bonus damage taken**: -40 → **0** · Dec 20, 2026 04:50 UTC · Build 6915 ([card](infographics/recent/6915-0f644b92e27d.svg); [full update](builds/6915.md))
-- **Corrupted penalty defs\[2\] — Roll weight**: 1.0 → **0.65** (Down 0.35 · 35.00%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-c271135f70f8.svg); [full update](builds/6905.md))
-- **Citadel basketball — Force mult bullet**: 12.0 → **2.0** (Down 10 · 83.33%) · Dec 10, 2026 20:25 UTC · Build 6905 ([card](infographics/recent/6905-2c9eee7979b3.svg); [full update](builds/6905.md))
+- **Corrupted penalty defs\[0\] — Bonus per tier\[1\]**: -2 → **-3** · Dec 22, 2026 21:57 UTC · Build 6938 ([card](infographics/recent/6938-b31213c6f3bc.svg); [full update](builds/6938.md))
+- **Corrupted penalty defs\[0\] — Bonus per tier\[3\]**: -8 → **-5** · Dec 22, 2026 21:57 UTC · Build 6938 ([card](infographics/recent/6938-64f3e6599c3b.svg); [full update](builds/6938.md))
+- **Corrupted penalty defs\[0\] — Bonus per tier\[4\]**: -11 → **-6** · Dec 22, 2026 21:57 UTC · Build 6938 ([card](infographics/recent/6938-81423fd21089.svg); [full update](builds/6938.md))
+- **Corrupted penalty defs\[10\] — Bonus per tier\[1\]**: -2 → **-3** · Dec 22, 2026 21:57 UTC · Build 6938 ([card](infographics/recent/6938-994020119165.svg); [full update](builds/6938.md))
+- **Corrupted penalty defs\[10\] — Bonus per tier\[2\]**: -5 → **-4** · Dec 22, 2026 21:57 UTC · Build 6938 ([card](infographics/recent/6938-4461c6d1148f.svg); [full update](builds/6938.md))
 
 </details>

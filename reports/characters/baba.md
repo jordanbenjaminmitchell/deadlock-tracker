@@ -4,6 +4,12 @@ Builds with clear value changes for a character on the current released roster. 
 
 [All builds](../index.md) · [Recent updates](../recent-changes.md)
 
+## Build 6938 · Dec 22, 2026
+
+- **Baba · Threadsap — Tech power from weapon damage loc token**: new setting **StolenWeaponDamageEffectiveness**
+
+[Full update](../builds/6938.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/67e466e84973bf2c19dd629fb84605a5e1a111ee)
+
 ## Build 6889 · Nov 30, 2026
 
 - **Baba — Maximum health**: 715.0 → **740.0** (Up 25 · 3.50%)
