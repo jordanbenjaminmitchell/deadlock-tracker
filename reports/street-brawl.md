@@ -1,14 +1,20 @@
 # Street Brawl changes
 
-The latest archived build is [6942](builds/6942.md). It has no confirmed Street Brawl value change.
+The latest archived build is [6947](builds/6947.md). It has 1 confirmed Street Brawl change.
 
-## Most recent confirmed change: build 6938
+## Most recent confirmed change: build 6947
 
-Recorded Dec 22, 2026 at 21:57 UTC. [Read the build report](builds/6938.md) or [check the source commit](https://github.com/SteamTracking/GameTracking-Deadlock/commit/67e466e84973bf2c19dd629fb84605a5e1a111ee).
+Recorded Dec 23, 2026 at 04:40 UTC. [Read the build report](builds/6947.md) or [check the source commit](https://github.com/SteamTracking/GameTracking-Deadlock/commit/27bc7cc394660cdb62e512492ed1a192b84bb265).
 
-- **Street Brawl — Christmas broker tier per round**: new setting **Structured data**
+- **Street Brawl — Christmas broker extra buy time**: new setting **40.0**
 
 ## Earlier Street Brawl updates
+
+### Build 6938 · Dec 22, 2026
+
+The watched Street Brawl data changed; see the report for exact values.
+
+[Full update](builds/6938.md) · [Source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/67e466e84973bf2c19dd629fb84605a5e1a111ee)
 
 ### Build 6915 · Dec 20, 2026
 

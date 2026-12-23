@@ -40,7 +40,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 - **Silver:** [26 builds](characters/silver.md)
 - **Sinclair:** [24 builds](characters/sinclair.md)
 - **Solomon:** [6 builds](characters/solomon.md)
-- **Street Brawl:** [browse mode changes](street-brawl.md) · 28 builds
+- **Street Brawl:** [browse mode changes](street-brawl.md) · 29 builds
 - **The Doorman:** [28 builds](characters/the-doorman.md)
 - **Venator:** [29 builds](characters/venator.md)
 - **Victor:** [28 builds](characters/victor.md)
@@ -54,7 +54,7 @@ Find an update by character or mode, or browse the builds below. Dates show when
 
 ### Items
 
-[Browse 155 items with recorded before-and-after values](items.md). Names come from game data and may include development labels.
+[Browse 156 items with recorded before-and-after values](items.md). Names come from game data and may include development labels.
 
 ## Updates by month
 
@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 8 | 6 |
+| [December 2026](#december-2026) | 9 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6947](builds/6947.md) | Dec 23, 2026 04:40 | Upgrade secret santa — Bot gift delay changed from 60.0 to 20.0. | [Card](infographics/6947.svg) |
 | [6942](builds/6942.md) | Dec 23, 2026 00:20 | Game data changed; see the report for exact values. | [Card](infographics/6942.svg) |
 | [6940](builds/6940.md) | Dec 22, 2026 23:04 | Game data changed; see the report for exact values. | [Card](infographics/6940.svg) |
 | [6938](builds/6938.md) | Dec 22, 2026 21:57 | Corrupted penalty defs\[0\] — Bonus per tier\[1\] changed from -2 to -3. | [Card](infographics/6938.svg) |

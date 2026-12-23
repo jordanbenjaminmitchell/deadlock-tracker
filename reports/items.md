@@ -763,6 +763,10 @@ Items with a recorded value in both saved builds. Names come from game data and 
 - **Scourge — Ability cooldown**: 38.0 → **35.0** (Down 3 · 7.89%) · Nov 21, 2025 · [build 5983](builds/5983.md)
 - **Scourge — Cooldown reduction**: 6 → **4** · Nov 21, 2025 · [build 5983](builds/5983.md)
 
+## Secret santa
+
+- **Upgrade secret santa — Bot gift delay**: 60.0 → **20.0** (Down 40 · 66.67%) · Dec 23, 2026 · [build 6947](builds/6947.md)
+
 ## Seraphim Wings
 
 - **Seraphim Wings — Air bonus damage taken**: -40 → **0** · Dec 20, 2026 · [build 6915](builds/6915.md)
