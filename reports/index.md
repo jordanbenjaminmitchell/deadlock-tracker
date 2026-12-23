@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 9 | 6 |
+| [December 2026](#december-2026) | 12 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,9 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6950](builds/6950.md) | Dec 23, 2026 15:16 | Upgrade no peeking — Tunnel entrance distance is now listed as 315.0. There is no confirmed earlier value. | [Card](infographics/6950.svg) |
+| [6949](builds/6949.md) | Dec 23, 2026 14:42 | Game data changed; see the report for exact values. | [Card](infographics/6949.svg) |
+| [6948](builds/6948.md) | Dec 23, 2026 13:11 | Game data changed; see the report for exact values. | [Card](infographics/6948.svg) |
 | [6947](builds/6947.md) | Dec 23, 2026 04:40 | Upgrade secret santa — Bot gift delay changed from 60.0 to 20.0. | [Card](infographics/6947.svg) |
 | [6942](builds/6942.md) | Dec 23, 2026 00:20 | Game data changed; see the report for exact values. | [Card](infographics/6942.svg) |
 | [6940](builds/6940.md) | Dec 22, 2026 23:04 | Game data changed; see the report for exact values. | [Card](infographics/6940.svg) |

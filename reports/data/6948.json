@@ -1,0 +1,1 @@
+{"build":6948,"changes":[{"category":"abilities","kind":"added","new":"mirage_sand_phantom","old":null,"path":"abilities.upgrade_ghost_of_christmas_present.m_vecAbilitiesExcludedFromImbue[2]"}],"compared_with":6947,"recorded_at":"2026-12-23T13:11:59Z","source":"https://github.com/SteamTracking/GameTracking-Deadlock/commit/c4d83d6456c2afed78622e1d3f95751b88bfc385"}

@@ -1,0 +1,1 @@
+{"build":6950,"changes":[{"category":"abilities","kind":"added","new":315.0,"old":null,"path":"abilities.upgrade_no_peeking.m_AutoIntrinsicModifiers[0].m_flTunnelEntranceDistance"}],"compared_with":6949,"recorded_at":"2026-12-23T15:16:00Z","source":"https://github.com/SteamTracking/GameTracking-Deadlock/commit/03a825eb5ac38751e6a3d45fc8d0f2313a48b724"}
