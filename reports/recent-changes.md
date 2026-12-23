@@ -1,20 +1,28 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6940](builds/6940.md) on Dec 22, 2026 at 23:04 UTC.
+**Latest build recorded:** [6942](builds/6942.md) on Dec 23, 2026 at 00:20 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 22, 2026 across 438 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 23, 2026 across 439 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
 This build changed game data, but there is no simple before-and-after value to highlight.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6940."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="This build changed game data, but there is no simple before-and-after value to highlight. Build 6942."></a>
 
-[See everything found in build 6940](builds/6940.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2005c4adc1d488383973e40c4a07795ad7fb563f).
+[See everything found in build 6942](builds/6942.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/e4e5789b1e477ef35f3105e1756b0706704763d3).
 
 ### Previous updates
+
+#### Build 6940 · Dec 22, 2026 23:04 UTC
+
+This build changed data without a simple value to highlight.
+
+<a href="infographics/6940.svg"><img src="infographics/6940.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6940."></a>
+
+[See all changes in build 6940](builds/6940.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2005c4adc1d488383973e40c4a07795ad7fb563f).
 
 #### Build 6938 · Dec 22, 2026 21:57 UTC
 
@@ -55,14 +63,6 @@ Key values in this update:
 - **Solomon · Setup Bishop — Street brawl value**: new setting **5**
 
 [See all changes in build 6915](builds/6915.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/1936827edbd39ed83ec99a35ffa138f7f6eda966).
-
-#### Build 6909 · Dec 11, 2026 01:03 UTC
-
-This build changed data without a simple value to highlight.
-
-<a href="infographics/6909.svg"><img src="infographics/6909.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6909."></a>
-
-[See all changes in build 6909](builds/6909.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ddfb25af194da8cad0328db996d842e45e3d9688).
 
 <details>
 <summary>Last five changes with a verified before and after</summary>

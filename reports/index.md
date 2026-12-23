@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 7 | 6 |
+| [December 2026](#december-2026) | 8 | 6 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6942](builds/6942.md) | Dec 23, 2026 00:20 | Game data changed; see the report for exact values. | [Card](infographics/6942.svg) |
 | [6940](builds/6940.md) | Dec 22, 2026 23:04 | Game data changed; see the report for exact values. | [Card](infographics/6940.svg) |
 | [6938](builds/6938.md) | Dec 22, 2026 21:57 | Corrupted penalty defs\[0\] — Bonus per tier\[1\] changed from -2 to -3. | [Card](infographics/6938.svg) |
 | [6916](builds/6916.md) | Dec 20, 2026 09:38 | Game data changed; see the report for exact values. | [Card](infographics/6916.svg) |
