@@ -1,20 +1,30 @@
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6953](builds/6953.md) on Dec 24, 2026 at 01:08 UTC.
+**Latest build recorded:** [6956](builds/6956.md) on Dec 24, 2026 at 08:51 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 24, 2026 across 444 saved builds. [Browse by month](index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 24, 2026 across 446 saved builds. [Browse by month](index.md#updates-by-month).
 
 ### Latest update
 
-Upgrade nutcracker — Lingering damage gap is now listed as **1.5**. There is no confirmed earlier value.
+Upgrade peppermint — Invalidating damage flags is now listed as ****. There is no confirmed earlier value.
 
-<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="Upgrade nutcracker — Lingering damage gap is now listed as 1.5. There is no confirmed earlier value. Build 6953."></a>
+<a href="infographics/latest.svg"><img src="infographics/latest.svg" width="320" alt="Upgrade peppermint — Invalidating damage flags is now listed as . There is no confirmed earlier value. Build 6956."></a>
 
-[See everything found in build 6953](builds/6953.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ea71e188078867ecb64ec5d592ff5d0bfc4883e7).
+[See everything found in build 6956](builds/6956.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/89dea6fb2270e5a37d8ad91a1d5e4245f812ce2b).
 
 ### Previous updates
+
+#### Build 6953 · Dec 24, 2026 01:08 UTC
+
+Upgrade nutcracker — Lingering damage gap is now listed as **1.5**. There is no confirmed earlier value.
+
+<a href="infographics/6953.svg"><img src="infographics/6953.svg" width="280" alt="Upgrade nutcracker — Lingering damage gap is now listed as 1.5. There is no confirmed earlier value. Build 6953."></a>
+
+- **Upgrade nutcracker — Lingering damage gap**: new setting **1.5**
+
+[See all changes in build 6953](builds/6953.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ea71e188078867ecb64ec5d592ff5d0bfc4883e7).
 
 #### Build 6950 · Dec 23, 2026 15:16 UTC
 
@@ -41,19 +51,6 @@ This build changed data without a simple value to highlight.
 <a href="infographics/6948.svg"><img src="infographics/6948.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6948."></a>
 
 [See all changes in build 6948](builds/6948.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/c4d83d6456c2afed78622e1d3f95751b88bfc385).
-
-#### Build 6947 · Dec 23, 2026 04:40 UTC
-
-Upgrade secret santa — Bot gift delay changed from **60.0** to **20.0**.
-
-<a href="infographics/6947.svg"><img src="infographics/6947.svg" width="280" alt="Upgrade secret santa — Bot gift delay changed from 60.0 to 20.0. Build 6947."></a>
-
-Key values in this update:
-
-- **Upgrade secret santa — Bot gift delay**: 60.0 → **20.0** (Down 40 · 66.67%)
-- **Street Brawl — Christmas broker extra buy time**: new setting **40.0**
-
-[See all changes in build 6947](builds/6947.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/27bc7cc394660cdb62e512492ed1a192b84bb265).
 
 <details>
 <summary>Last five changes with a verified before and after</summary>
