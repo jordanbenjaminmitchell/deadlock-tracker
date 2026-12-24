@@ -9,21 +9,31 @@ Each report compares values in the game files and links back to the source. A ch
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6950](reports/builds/6950.md) on Dec 23, 2026 at 15:16 UTC.
+**Latest build recorded:** [6953](reports/builds/6953.md) on Dec 24, 2026 at 01:08 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 23, 2026 across 443 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 24, 2026 across 444 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-Upgrade no peeking — Tunnel entrance distance is now listed as **315.0**. There is no confirmed earlier value.
+Upgrade nutcracker — Lingering damage gap is now listed as **1.5**. There is no confirmed earlier value.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Upgrade no peeking — Tunnel entrance distance is now listed as 315.0. There is no confirmed earlier value. Build 6950."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Upgrade nutcracker — Lingering damage gap is now listed as 1.5. There is no confirmed earlier value. Build 6953."></a>
 
-[See everything found in build 6950](reports/builds/6950.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/03a825eb5ac38751e6a3d45fc8d0f2313a48b724).
+[See everything found in build 6953](reports/builds/6953.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/ea71e188078867ecb64ec5d592ff5d0bfc4883e7).
 
 ### Previous updates
+
+#### Build 6950 · Dec 23, 2026 15:16 UTC
+
+Upgrade no peeking — Tunnel entrance distance is now listed as **315.0**. There is no confirmed earlier value.
+
+<a href="reports/infographics/6950.svg"><img src="reports/infographics/6950.svg" width="280" alt="Upgrade no peeking — Tunnel entrance distance is now listed as 315.0. There is no confirmed earlier value. Build 6950."></a>
+
+- **Upgrade no peeking — Tunnel entrance distance**: new setting **315.0**
+
+[See all changes in build 6950](reports/builds/6950.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/03a825eb5ac38751e6a3d45fc8d0f2313a48b724).
 
 #### Build 6949 · Dec 23, 2026 14:42 UTC
 
@@ -53,14 +63,6 @@ Key values in this update:
 - **Street Brawl — Christmas broker extra buy time**: new setting **40.0**
 
 [See all changes in build 6947](reports/builds/6947.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/27bc7cc394660cdb62e512492ed1a192b84bb265).
-
-#### Build 6942 · Dec 23, 2026 00:20 UTC
-
-This build changed data without a simple value to highlight.
-
-<a href="reports/infographics/6942.svg"><img src="reports/infographics/6942.svg" width="280" alt="This build changed data without a simple value to highlight. Build 6942."></a>
-
-[See all changes in build 6942](reports/builds/6942.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/e4e5789b1e477ef35f3105e1756b0706704763d3).
 
 <details>
 <summary>Last five changes with a verified before and after</summary>
