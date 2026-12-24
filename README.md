@@ -9,21 +9,31 @@ Each report compares values in the game files and links back to the source. A ch
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6956](reports/builds/6956.md) on Dec 24, 2026 at 08:51 UTC.
+**Latest build recorded:** [6957](reports/builds/6957.md) on Dec 24, 2026 at 15:55 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 24, 2026 across 446 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 24, 2026 across 447 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-Upgrade peppermint — Invalidating damage flags is now listed as ****. There is no confirmed earlier value.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="Upgrade peppermint — Invalidating damage flags is now listed as . There is no confirmed earlier value. Build 6956."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6957."></a>
 
-[See everything found in build 6956](reports/builds/6956.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/89dea6fb2270e5a37d8ad91a1d5e4245f812ce2b).
+[See everything found in build 6957](reports/builds/6957.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/7ab0159c04b45703ca4f3e4c94042fe85cd821e9).
 
 ### Previous updates
+
+#### Build 6956 · Dec 24, 2026 08:51 UTC
+
+Upgrade peppermint — Invalidating damage flags is now listed as ****. There is no confirmed earlier value.
+
+<a href="reports/infographics/6956.svg"><img src="reports/infographics/6956.svg" width="280" alt="Upgrade peppermint — Invalidating damage flags is now listed as . There is no confirmed earlier value. Build 6956."></a>
+
+- **Upgrade peppermint — Invalidating damage flags**: new setting ****
+
+[See all changes in build 6956](reports/builds/6956.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/89dea6fb2270e5a37d8ad91a1d5e4245f812ce2b).
 
 #### Build 6953 · Dec 24, 2026 01:08 UTC
 
