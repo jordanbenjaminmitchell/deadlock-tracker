@@ -9,21 +9,37 @@ Each report compares values in the game files and links back to the source. A ch
 <!-- RECENT_CHANGES_START -->
 ## What changed in Deadlock?
 
-**Latest build recorded:** [6960](reports/builds/6960.md) on Dec 25, 2026 at 05:01 UTC.
+**Latest build recorded:** [6962](reports/builds/6962.md) on Dec 25, 2026 at 13:33 UTC.
 
 **Tracker check:** Scheduled every five minutes. [See the most recent check and its time](https://github.com/jordanbenjaminmitchell/deadlock-tracker/actions/workflows/track.yml). GitHub may start a check late.
 
-**History covered:** Oct 25, 2025–Dec 25, 2026 across 449 saved builds. [Browse by month](reports/index.md#updates-by-month).
+**History covered:** Oct 25, 2025–Dec 25, 2026 across 451 saved builds. [Browse by month](reports/index.md#updates-by-month).
 
 ### Latest update
 
-New years fireworks random hideout 110 — Un show duration seconds changed from **110** to **90**.
+No value changed in the game data this tracker watches.
 
-<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="New years fireworks random hideout 110 — Un show duration seconds changed from 110 to 90. Build 6960."></a>
+<a href="reports/infographics/latest.svg"><img src="reports/infographics/latest.svg" width="320" alt="No value changed in the game data this tracker watches. Build 6962."></a>
 
-[See everything found in build 6960](reports/builds/6960.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/3545d6e48768fcefd23b2c54d0134c19e579ad8f).
+[See everything found in build 6962](reports/builds/6962.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/2959fb085a7431e0648547368564fa8ca0f21403).
 
 ### Previous updates
+
+#### Build 6960 · Dec 25, 2026 05:01 UTC
+
+New years fireworks random hideout 110 — Un show duration seconds changed from **110** to **90**.
+
+<a href="reports/infographics/6960.svg"><img src="reports/infographics/6960.svg" width="280" alt="New years fireworks random hideout 110 — Un show duration seconds changed from 110 to 90. Build 6960."></a>
+
+Key values in this update:
+
+- **New years fireworks random hideout 110 — Un show duration seconds**: 110 → **90** (Down 20 · 18.18%)
+- **Hideout xmas 2026 present1 pickup — Bob amplitude**: new setting **6.0**
+- **Hideout xmas 2026 present1 pickup — Bob frequency**: new setting **0.5**
+- **Hideout xmas 2026 present1 pickup — Fly arc height**: new setting **48.0**
+- **Hideout xmas 2026 present1 pickup — Fly duration**: new setting **1.25**
+
+[See all changes in build 6960](reports/builds/6960.md) · [Check the source](https://github.com/SteamTracking/GameTracking-Deadlock/commit/3545d6e48768fcefd23b2c54d0134c19e579ad8f).
 
 #### Build 6959 · Dec 24, 2026 23:08 UTC
 
