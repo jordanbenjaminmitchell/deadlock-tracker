@@ -1,6 +1,6 @@
 # Street Brawl changes
 
-The latest archived build is [6962](builds/6962.md). It has no confirmed Street Brawl value change.
+The latest archived build is [6965](builds/6965.md). It has no confirmed Street Brawl value change.
 
 ## Most recent confirmed change: build 6947
 

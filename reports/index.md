@@ -62,7 +62,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Month | Changes found | Other builds |
 |---|---:|---:|
-| [December 2026](#december-2026) | 16 | 10 |
+| [December 2026](#december-2026) | 17 | 10 |
 | [November 2026](#november-2026) | 12 | 17 |
 | [October 2026](#october-2026) | 25 | 26 |
 | [September 2026](#september-2026) | 6 | 8 |
@@ -82,6 +82,7 @@ The first number counts builds with a change in the files we follow. The second 
 
 | Build | Recorded (UTC) | What stood out | Card |
 |---:|---|---|---|
+| [6965](builds/6965.md) | Dec 25, 2026 21:13 | Christmas broker closed announcement duration — Christmas broker closed announcement duration is now listed as 8.0. There is no confirmed earlier value. | [Card](infographics/6965.svg) |
 | [6960](builds/6960.md) | Dec 25, 2026 05:01 | New years fireworks random hideout 110 — Un show duration seconds changed from 110 to 90. | [Card](infographics/6960.svg) |
 | [6959](builds/6959.md) | Dec 24, 2026 23:08 | Game data changed; see the report for exact values. | [Card](infographics/6959.svg) |
 | [6956](builds/6956.md) | Dec 24, 2026 08:51 | Upgrade peppermint — Invalidating damage flags is now listed as . There is no confirmed earlier value. | [Card](infographics/6956.svg) |
